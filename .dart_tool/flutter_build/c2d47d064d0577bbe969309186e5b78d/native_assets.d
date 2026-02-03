@@ -1,0 +1,1 @@
+ C:\\Users\\Fatoumata\\FLUTTER\\urne\\.dart_tool\\flutter_build\\c2d47d064d0577bbe969309186e5b78d\\native_assets.yaml: 
